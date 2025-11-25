@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <meta charset="UTF-8">                                                  
+        <script src="https://cdn.tailwindcss.com"></script> <!-- Internet required --> 
+        <meta name="viewport" content="width=device-width">
+        <script src="/script.js"></script> <!-- element manipulation --> 
+    </head>
+
+    <body>
+              <!-- Splash screen on top -->
+            <div id="splash" class="fixed inset-0 bg-black flex items-center justify-center z-50 ">
+                  <img src="/images/cemted.png" alt="Band Logo" class="w-80 drop-shadow-2xl">
+            </div>
+            <!-- 
+                - fixed = stays in place
+                - inset-0 = covers entire screen (top, right, bottom, left = 0)
+                - z-50 = layers it on top
+                - flex items-center justify-center = centers the logo
+            -->
+
+            <!-- Main content (hidden behind splash initially) -->
+            <div class="main-content">
+                    <body class="bg-black"> 
+                            <!-- Main content -->
+                        <header class="w-full bg-black flex justify-center items-center p-4">
+                            <img src="/images/cemted.png" alt="Band Logo" class="w-32">
+                        </header>
+
+                            <!-- Horizontal Scrolling Gallery -->
+                        <section class="w-full overflow-x-auto py-12 bg-black">
+                            <div id="gallery-container" class="flex gap-6 px-8"></div>
+                        </section>
+                    </body>
+            </div>
+    </body>
+</html>
